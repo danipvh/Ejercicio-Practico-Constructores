@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ejercicio Constructores</title>
+    <style>
+        .container { border: 1px solid #ccc; padding: 20px; width: 300px; text-align: center; margin-bottom: 20px; }
+        #display-tiempo { font-size: 2rem; font-weight: bold; margin: 10px 0; }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h2>Cronómetro</h2>
+        <p>Tiempo transcurrido: </p>
+        <div id="display-tiempo"> 00:00 </div>
+        <button onclick="miCronometro.mostrarTiempo()"> Mostrar tiempo </button>
+        <button onclick="miCronometro.reiniciar()"> Reiniciar </button>
+    </div>
+
+    <div class="container">
+        <h2>Sumatoria</h2>
+        <button onclick="miSumatoria.sumar()">Sumar</button>
+    </div>
+
+    <script src="assets/js/alumno.js"></script>
+    <script src="assets/js/banda.js"></script>
+    <script src="assets/js/perro.js"></script>
+    <script src="assets/js/cronometro.js"></script>
+    <script src="assets/js/sumatoria.js"></script>
+</body>
+</html>
